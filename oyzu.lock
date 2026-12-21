@@ -33,17 +33,37 @@ reference = "go/app"
 profile = "app"
 package = "oyzu/go"
 major = 0
-version = "0.1.3"
-release = "sha256:5e1be040df33ffea376a73409bb5050a29fa03b0e4f77a736e9f313fdc49c7f9"
+version = "0.1.4"
+release = "sha256:9333a0ba722b227d359ba45e5f4871b4b2db04bf75933ef64633f3ab7aaf3c9a"
 
 [[plugin.payloads]]
 os = "linux"
 arch = "amd64"
 abi = "musl"
-digest = "sha256:5a48d6d9a424f6532967496b5421992c534b0cbfac0194b413179ea3880eb48f"
+digest = "sha256:e2b08c0428ff55e4a41e2b9be8398a01e73c93a5dbccb92cbb69c9ae024e241f"
 
 [[plugin.payloads]]
 os = "windows"
 arch = "amd64"
 abi = "msvc"
-digest = "sha256:41d947a793e899743c18beca0319a474a82862686235b21a0fc3950bbc12f141"
+digest = "sha256:4fa13db6df9e5a02c6609813bfdf5bb91613943101c2075d5c98b6a11e9fc7ef"
+
+[[plugin]]
+reference = "go/library"
+profile = "library"
+package = "oyzu/go"
+major = 0
+version = "0.1.4"
+release = "sha256:9333a0ba722b227d359ba45e5f4871b4b2db04bf75933ef64633f3ab7aaf3c9a"
+
+[[plugin.payloads]]
+os = "linux"
+arch = "amd64"
+abi = "musl"
+digest = "sha256:e2b08c0428ff55e4a41e2b9be8398a01e73c93a5dbccb92cbb69c9ae024e241f"
+
+[[plugin.payloads]]
+os = "windows"
+arch = "amd64"
+abi = "msvc"
+digest = "sha256:4fa13db6df9e5a02c6609813bfdf5bb91613943101c2075d5c98b6a11e9fc7ef"
