@@ -1,0 +1,69 @@
+format = 1
+environment = []
+tool = []
+
+[[resolved_environment]]
+required_capabilities = []
+request_digest = "sha256:8d3824be5e82c515722900a2ca2a7bb89ae8e004e654a6ea00547a17327456f5"
+roots = ["sha256:d6d9c86e93a90253323f88dad18445cc1e712c333b37b0a1ca4a757c26fcd037"]
+
+[resolved_environment.requests]
+"oyzu:go" = "1.26.0"
+
+[resolved_environment.native_constraints]
+"oyzu:go" = ["go-minimum:>=1.26.0"]
+
+[resolution."sha256:d6d9c86e93a90253323f88dad18445cc1e712c333b37b0a1ca4a757c26fcd037"]
+tool = "oyzu:go"
+version = "1.26.0"
+backend_digest = "sha256:b03a56044afc327f709f699dc5d62874624ff05cc426afed981d2bf679b93705"
+execution_platform = "linux/amd64/gnu"
+components = []
+
+[resolution."sha256:d6d9c86e93a90253323f88dad18445cc1e712c333b37b0a1ca4a757c26fcd037".inputs.archive]
+url = "https://dl.google.com/go/go1.26.0.linux-amd64.tar.gz"
+digest = "sha256:aac1b08a0fb0c4e0a7c1555beb7b59180b05dfc5a3d62e40e9de90cd42f88235"
+
+[resolution."sha256:d6d9c86e93a90253323f88dad18445cc1e712c333b37b0a1ca4a757c26fcd037".evidence]
+strength = "checksum-file"
+mechanism = "publisher-checksum-file"
+
+[[plugin]]
+reference = "go/app"
+profile = "app"
+package = "oyzu/go"
+major = 0
+version = "0.1.4"
+release = "sha256:9333a0ba722b227d359ba45e5f4871b4b2db04bf75933ef64633f3ab7aaf3c9a"
+
+[[plugin.payloads]]
+os = "linux"
+arch = "amd64"
+abi = "musl"
+digest = "sha256:e2b08c0428ff55e4a41e2b9be8398a01e73c93a5dbccb92cbb69c9ae024e241f"
+
+[[plugin.payloads]]
+os = "windows"
+arch = "amd64"
+abi = "msvc"
+digest = "sha256:4fa13db6df9e5a02c6609813bfdf5bb91613943101c2075d5c98b6a11e9fc7ef"
+
+[[plugin]]
+reference = "go/library"
+profile = "library"
+package = "oyzu/go"
+major = 0
+version = "0.1.4"
+release = "sha256:9333a0ba722b227d359ba45e5f4871b4b2db04bf75933ef64633f3ab7aaf3c9a"
+
+[[plugin.payloads]]
+os = "linux"
+arch = "amd64"
+abi = "musl"
+digest = "sha256:e2b08c0428ff55e4a41e2b9be8398a01e73c93a5dbccb92cbb69c9ae024e241f"
+
+[[plugin.payloads]]
+os = "windows"
+arch = "amd64"
+abi = "msvc"
+digest = "sha256:4fa13db6df9e5a02c6609813bfdf5bb91613943101c2075d5c98b6a11e9fc7ef"

@@ -1,0 +1,6 @@
+# oyzu: one build per command in this module (oyzu finds go.mod by itself).
+builds:
+  protoc-gen-grpc-gateway: {uses: go/app, path: protoc-gen-grpc-gateway}
+  protoc-gen-openapiv2: {uses: go/app, path: protoc-gen-openapiv2}
+  protoc-gen-openapiv3: {uses: go/app, path: protoc-gen-openapiv3}
+  openapiv3-merge: {uses: go/app, path: openapiv3-merge}

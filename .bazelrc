@@ -3,3 +3,7 @@ common --incompatible_enable_proto_toolchain_resolution
 
 build --cxxopt=-std=c++17 --host_cxxopt=-std=c++17
 build --test_output=errors
+
+# oyzu remote cache: a drop-in for BuildBuddy's. Use with --config=oyzu and put
+# your key in ~/.bazelrc: build:oyzu --remote_header=x-buildbuddy-api-key=<key>
+build:oyzu --remote_cache=grpcs://remote.oyzu.ai
